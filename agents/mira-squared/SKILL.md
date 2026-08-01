@@ -7,7 +7,7 @@ description: >-
   ao lado. Cada slide de conteúdo vira só o título no topo + a animação num canvas
   quadrado (lado = altura do 16:9, 100vh; laterais em #333), com o eixo reformulado
   por metáfora para preencher o quadrado. Texto, cores, timings e loop intactos.
-  Use SEMPRE que o usuário disser /mira-squared,
+  Use SEMPRE que o usuário disser mira-squared,
   versão quadrada, deixa quadrado, formato 1:1, 1080x1080, apresentação quadrada,
   vídeo quadrado, cria um slide quadrado, novo slide 1:1, ou pedir o deck ou um
   slide novo num formato quadrado.
@@ -20,7 +20,7 @@ Transforma um deck 16:9 do Mira numa versão **quadrada**, para gravar como víd
 - **Modo conversão (padrão quando existe deck 16:9):** reformula um deck existente, slide a slide, conforme o playbook abaixo.
 - **Modo criação nativa (quando NÃO existe deck de origem, ou o usuário pede um slide novo já quadrado):** cria o slide do zero direto na geometria quadrada. Veja "Criação do zero na geometria nativa".
 
-> **Fonte da verdade:** o padrão desta skill está congelado na spec `_reversa_sdd/responsividade/sdd/mira-squared-1x1.md` (score 92) e no mockup `_reversa_sdd/responsividade/sdd/referencias/1.jpg`. Quando em dúvida sobre um valor exato, o resultado deve bater com o mockup. O padrão de qualidade do reflow é o mesmo do `/mira-vertical`.
+> **Fonte da verdade:** o padrão desta skill está congelado na spec `_reversa_sdd/responsividade/sdd/mira-squared-1x1.md` (score 92) e no mockup `_reversa_sdd/responsividade/sdd/referencias/1.jpg`. Quando em dúvida sobre um valor exato, o resultado deve bater com o mockup. O padrão de qualidade do reflow é o mesmo do `mira-vertical`.
 
 ## O resultado, em uma frase
 

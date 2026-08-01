@@ -4,8 +4,8 @@ description: >-
   Motor de montagem atômica que cria apresentações interativas em HTML/Tailwind com
   componentes Glassmorphism modulares e navegação card-a-card. Use SEMPRE que o
   usuário quiser montar ou gerar uma apresentação, transformar um plano de slides (do
-  /mira-planner) ou um capítulo em HTML, criar um deck do zero, ou pedir slides
-  interativos. Normalmente roda depois do /mira-planner e antes do /mira-validator.
+  mira-planner) ou um capítulo em HTML, criar um deck do zero, ou pedir slides
+  interativos. Normalmente roda depois do mira-planner e antes do mira-validator.
 ---
 
 # Skill: Apresentação de Dados em Cards Animados
@@ -27,7 +27,7 @@ Atue como engenheiro de front-end UX/UI: transforme dados brutos numa página HT
 
 ### Passo 0: Planejamento de Conteudo (OBRIGATORIO)
 
-Antes de qualquer montagem visual, chame a skill `/mira-planner`. Ele analisa o conteudo do capitulo e gera um plano estruturado de slides (quantidade, tipo de card, conteudo de cada um). Apos aprovacao, o plano passa pelo `/mira-copywriter`, que refina titulos, descricoes e selecao de imagens.
+Antes de qualquer montagem visual, chame a skill `mira-planner`. Ele analisa o conteudo do capitulo e gera um plano estruturado de slides (quantidade, tipo de card, conteudo de cada um). Apos aprovacao, o plano passa pelo `mira-copywriter`, que refina titulos, descricoes e selecao de imagens.
 
 - Se o usuario pediu "sem feedback", "direto", "sem confirmacao" ou similar: o pipeline roda sem pedir aprovacao.
 - Caso contrario: o planejador apresenta o plano; apos aprovacao o copywriter refina e mostra as mudancas antes de continuar.
@@ -124,11 +124,11 @@ Para cada template selecionado:
 - **CTA obrigatorio:** Inserir `card_cta.html` no meio da apresentacao (entre os cards 4-8)
 
 ### Geracao de Imagens
-- Se um slide precisa de imagem que nao existe em `decks/<deck>/assets/`, chame a skill `/mira-visuals` para gera-la antes de montar o slide.
+- Se um slide precisa de imagem que nao existe em `decks/<deck>/assets/`, chame a skill `mira-visuals` para gera-la antes de montar o slide.
 
 ### Passo 5: Validacao Automatica (OBRIGATORIO)
 
-Apos gerar o `index.html` e copiar os assets, chame a skill `/mira-validator`. Ela checa cores, logos, videos, layout e estrutura; corrija falhas criticas antes de apresentar ao usuario.
+Apos gerar o `index.html` e copiar os assets, chame a skill `mira-validator`. Ela checa cores, logos, videos, layout e estrutura; corrija falhas criticas antes de apresentar ao usuario.
 
 ## 🎨 Regras de Estilo e Design
 

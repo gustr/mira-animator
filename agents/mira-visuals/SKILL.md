@@ -7,7 +7,7 @@ description: >
   Use esta skill SEMPRE que o usuário disser: "criar imagem", "gerar imagem", "ilustração",
   "diagrama", "gráfico estático", "infográfico", "resumo visual", "quadro resumo",
   "imagem para o slide", "visual para o deck", ou qualquer variação sobre criar elementos
-  visuais estáticos. Para ANIMAÇÕES use /mira-animator; esta skill produz imagens PARADAS.
+  visuais estáticos. Para ANIMAÇÕES use mira-animator; esta skill produz imagens PARADAS.
 ---
 
 # Skill: Mira Visuals — Imagens Estáticas para Slides
@@ -33,7 +33,7 @@ Fusão das antigas `mira-illustrator` (painéis 1920x800) e `mira-infographic` (
 
 ## Pipelines
 
-**A — Fotorrealismo**: invoque `/mira-image-prompt` para montar o prompt JSON e entregue ao usuário para gerar no serviço de imagem (Gemini/Nano Banana, Midjourney etc.). Se houver skill de geração instalada, encadeie.
+**A — Fotorrealismo**: invoque `mira-image-prompt` para montar o prompt JSON e entregue ao usuário para gerar no serviço de imagem (Gemini/Nano Banana, Midjourney etc.). Se houver skill de geração instalada, encadeie.
 
 **B — Diagrama técnico (D3)**: gere HTML+D3 com o layout fullwidth, setas e labels legíveis. Consulte as diretrizes D3 em `agents/mira-animator/references/`.
 
@@ -50,7 +50,7 @@ O caminho é relativo à pasta da skill; da raiz do projeto:
 node agents/mira-visuals/scripts/capture.cjs <input.html> <output.png> <largura> <altura>
 ```
 
-Instalado num projeto do usuário, o caminho vira `.claude/skills/mira-visuals/scripts/capture.cjs`.
+Instalado num projeto do usuário, o caminho vira `.claude/skills/mira-visuals/scripts/capture.cjs` (ou `.opencode/skills/mira-visuals/scripts/capture.cjs`).
 
 É `.cjs` de propósito (mesmo padrão do `mira-slide-to-video`): roda igual no repo-fonte, que é
 `"type": "module"`, e instalado, sem virar ESM. Se o `puppeteer` não estiver instalado, o script

@@ -8,7 +8,7 @@ description: >-
   imagem estática, com o loop da Regra Zero na moldura. NÃO confunda: para GERAR imagem
   nova use mira-visuals ou mira-image-prompt; para ANIMAR a imagem use
   mira-img-animator; este só POSICIONA uma imagem pronta. Use SEMPRE que o
-  usuário disser /mira-image, coloca essa imagem no slide, põe essa foto no
+  usuário disser mira-image, coloca essa imagem no slide, põe essa foto no
   slide, insere essa imagem, adiciona essa figura ao deck, slide com essa imagem,
   mostra esse print no slide, ou fornecer um arquivo de imagem ou URL pedindo
   para exibir.
@@ -100,7 +100,7 @@ Para **foto decorativa de ponta a ponta**: troque `object-fit: contain` por `cov
 2. **Levar a imagem para o deck.** Copie (ou baixe) para `decks/<deck>/assets/`, com nome limpo. Referencie por caminho relativo.
 3. **Montar o card limpo:** título no topo (sem ícone, máx. 6 palavras, sem legenda embaixo), imagem grande e central, `object-fit` adequado (contain por padrão), moldura com glow. Inserir como `<section>` no padrão do deck; preservar o sistema de navegação.
 4. **Conferir:** imagem não cortada (salvo cover pedido) nem distorcida, `alt` preenchido, caminho relativo válido, crédito em comentário se exigido.
-5. **Reportar.** Caminho do arquivo do slide, nome do asset copiado, `object-fit` usado e o loop em uma frase. Lembre que abre por `file://` sem servidor. Se o usuário quiser a imagem em movimento, aponte o `/mira-img-animator`.
+5. **Reportar.** Caminho do arquivo do slide, nome do asset copiado, `object-fit` usado e o loop em uma frase. Lembre que abre por `file://` sem servidor. Se o usuário quiser a imagem em movimento, aponte o `mira-img-animator`.
 
 ## Checklist
 

@@ -5,7 +5,7 @@ description: >-
   apresenta, o celular espelha, controla (avançar/voltar) e desenha (telestrator
   sincronizado). Sem app, sem login e sem internet — só a mesma rede ou o hotspot
   do celular; sem o atalho instalado, o deck segue 100% funcional em file://. Use
-  SEMPRE que o usuário disser /mira-remote-control, apresentar com o celular, controlar
+  SEMPRE que o usuário disser mira-remote-control, apresentar com o celular, controlar
   pelo celular, controle remoto da apresentação, espelhar no celular, segunda tela,
   passar slide pelo celular, apresentar andando pela sala, QR para controlar o
   deck, ou pedir para o celular/tablet comandar ou acompanhar a apresentação.
@@ -35,7 +35,7 @@ Ativa num deck existente a camada do **mira-remote**: um servidor leve serve o d
    - `remote-control-apple.command` na raiz (macOS; serve também para Linux; rode `chmod +x` nele quando o sistema não for Windows)
 3. **Atualize o `mira-draw.js` do deck** com a cópia de `mira-templates/authoring/mira-draw.js`, gravando em `mira/mira-draw.js`. A versão antiga não tem a API de sincronização (`miraDraw.onchange`/`setShapes`); sem ela o desenho não espelha. Ajuste (ou adicione antes do `</body>`) a tag `<script src="mira/mira-draw.js" defer></script>`. Se houver um `mira-draw.js` antigo na raiz do deck, remova-o.
 4. **Confira o Node:** o servidor exige Node >= 18 na máquina que apresenta. Não instale nada: o launcher orienta o usuário se faltar.
-5. **Se o deck usa CDN** (Tailwind, fontes), recomende rodar o `/mira-offline` antes: o celular busca os assets pelo servidor local, e CDN exigiria internet no celular.
+5. **Se o deck usa CDN** (Tailwind, fontes), recomende rodar o `mira-offline` antes: o celular busca os assets pelo servidor local, e CDN exigiria internet no celular.
 6. **Reporte ao usuário:**
    - Como apresentar: duplo clique em `remote-control-windows.bat` (Windows) ou `remote-control-apple.command` (macOS/Linux); o deck abre com um QR no canto; escanear com o celular; o QR some e o celular controla.
    - Teclas no notebook: `C` mostra/esconde o QR de novo; `P` liga a caneta; setas navegam.
@@ -59,5 +59,5 @@ Ativa num deck existente a camada do **mira-remote**: um servidor leve serve o d
 - [ ] `mira/mira-draw.js` na versão com API de sync (sem cópia antiga na raiz).
 - [ ] `index.html` do deck INTACTO (a camada é opcional; nada injetado no arquivo).
 - [ ] Usuário sabe: duplo clique + escanear; tecla `C`; firewall = PERMITIR.
-- [ ] Deck com CDN: sugerido `/mira-offline` antes de apresentar.
+- [ ] Deck com CDN: sugerido `mira-offline` antes de apresentar.
 - [ ] Texto em português correto, sem travessão.

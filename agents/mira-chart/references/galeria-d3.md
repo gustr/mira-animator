@@ -16,7 +16,7 @@ Baseada na galeria oficial do D3 (observablehq.com/@d3/gallery). Use a pergunta 
 | Correlação com 3ª dimensão | 3 quantitativos | Bubble (área = 3ª variável) | Scatter com cor | `scaleSqrt` para raio |
 | Distribuição de 1 variável | quantitativo | Histograma | Density plot, box plot, violin | `bin` |
 | Comparar distribuições entre grupos | categórico + quantitativo | Box plot | Violin, beeswarm, ridgeline | `bin`, `forceSimulation` (beeswarm) |
-| Ranking que muda no tempo | temporal + categórico + ordem | Bump chart | Bar chart race (animado, encadear /mira-animator) | `line`, `scalePoint` |
+| Ranking que muda no tempo | temporal + categórico + ordem | Bump chart | Bar chart race (animado, encadear mira-animator) | `line`, `scalePoint` |
 | Fluxo entre estados/etapas | origem-destino + volume | Sankey | Chord (fluxos mútuos) | `d3-sankey`, `chord` |
 | Relações em rede | nós + arestas | Force-directed graph | Arc diagram, matriz de adjacência | `forceSimulation` |
 | Valores por região geográfica | geográfico + quantitativo | Choropleth | Símbolos proporcionais no mapa | `geoPath`, `geoMercator` |

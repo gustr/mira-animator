@@ -6,7 +6,7 @@ description: >-
   preenchendo o frame. Recebe quais slides (um, vários ou todos) e a resolução
   (16:9, 9:16, 1:1), encadeia com transição (4 segundos por slide, alterável),
   toca animações finitas como o chart-race por inteiro e nunca toca no deck
-  original. Use SEMPRE que o usuário disser /mira-slide-to-video, gerar
+  original. Use SEMPRE que o usuário disser mira-slide-to-video, gerar
   vídeo do slide, transformar slide em vídeo, exportar slide como mp4, gravar a
   animação do slide, vídeo do deck, quero um mp4 do slide, renderizar o slide em
   vídeo, ou fazer um Reels/Short a partir do slide.
@@ -39,7 +39,7 @@ Precisa de **ffmpeg** no PATH (ou em `MIRA_FFMPEG`) e dos pacotes **puppeteer** 
    ```
    npm install puppeteer puppeteer-screen-recorder --no-save --prefix "<pasta-temp>"
    ```
-   (ex. de pasta-temp: `%TEMP%/mira-s2v` no Windows.) O `puppeteer` baixa um Chromium próprio; se preferir usar o Chrome já instalado, sete `MIRA_CHROME` para o `chrome.exe` (o script já tenta locais comuns no Windows sozinho).
+   (ex. de pasta-temp: `%TEMP%mira-s2v` no Windows.) O `puppeteer` baixa um Chromium próprio; se preferir usar o Chrome já instalado, sete `MIRA_CHROME` para o `chrome.exe` (o script já tenta locais comuns no Windows sozinho).
 3. **Rodar com NODE_PATH** para a pasta temp:
    ```
    NODE_PATH="<pasta-temp>/node_modules" node "<skill>/scripts/build-video.cjs" <deck.html> <saida.mp4> [flags]

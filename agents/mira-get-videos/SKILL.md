@@ -1,20 +1,20 @@
 ---
 name: mira-get-videos
 description: >-
-  Baixa os vídeos de fundo do Mira para mira-templates/videos_header/. Use SEMPRE que o usuário disser: "/mira-get-videos", "baixar vídeos", "instalar vídeos do mira", "quero os backgrounds de vídeo" ou "os vídeos não estão aparecendo".
+  Baixa os vídeos de fundo do Mira para mira-templates/videos_header/. Use SEMPRE que o usuário disser: "mira-get-videos", "baixar vídeos", "instalar vídeos do mira", "quero os backgrounds de vídeo" ou "os vídeos não estão aparecendo".
 ---
 
 # Skill: Download de Vídeos de Fundo (Mira)
 
 ## Objetivo
 
-Baixar o pacote de vídeos `.mp4` do Mira e extrair em `mira-templates/videos_header/` na pasta de trabalho atual. Os vídeos são usados pelo `/mira-builder` como backgrounds de cards animados.
+Baixar o pacote de vídeos `.mp4` do Mira e extrair em `mira-templates/videos_header/` na pasta de trabalho atual. Os vídeos são usados pelo `mira-builder` como backgrounds de cards animados.
 
 ## Fluxo de Execução
 
 ### Passo 1: Localizar o manifesto
 
-Use `Glob` com o padrão `**\/mira-get-videos\/manifest.json` para encontrar o manifesto instalado (estará em `.claude/skills/mira-get-videos/` ou `.agents/skills/mira-get-videos/`). Leia o arquivo e parse o JSON.
+Use `Glob` com o padrão `**\mira-get-videos\/manifest.json` para encontrar o manifesto instalado (estará em `.claude/skills/mira-get-videos/`, `.agents/skills/mira-get-videos/` ou `.opencode/skills/mira-get-videos/`). Leia o arquivo e parse o JSON.
 
 Se não encontrar, informe:
 > "Manifesto não encontrado. Verifique se o Mira está instalado nesta pasta (`npx mira-animator install`)."
@@ -71,9 +71,9 @@ rm mira-videos.zip
 ```
 
 Verifique quantos `.mp4` existem em `mira-templates/videos_header/`. Informe:
-> "✔ 18 vídeos instalados em mira-templates/videos_header/. Já pode usar o `/mira-builder` com backgrounds de vídeo."
+> "✔ 18 vídeos instalados em mira-templates/videos_header/. Já pode usar o `mira-builder` com backgrounds de vídeo."
 
-Se a contagem for diferente de 18, avise e sugira rodar `/mira-get-videos` novamente.
+Se a contagem for diferente de 18, avise e sugira rodar `mira-get-videos` novamente.
 
 ## Notas
 

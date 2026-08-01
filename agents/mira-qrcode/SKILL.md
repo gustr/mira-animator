@@ -8,7 +8,7 @@ description: >-
   e o QR central, sem legenda do link); módulos escuros sobre cartão branco,
   laranja só na moldura e no título. Herda a Regra Zero do mira-animator, mas o
   QR fica ESTÁTICO e o loop interno vai na moldura. Use SEMPRE que o usuário
-  disser /mira-qrcode, QR code, qrcode, código QR, gera um QR, coloca um QR no
+  disser mira-qrcode, QR code, qrcode, código QR, gera um QR, coloca um QR no
   slide, QR do link, QR de inscrição, QR de CTA, código para escanear, ou pedir
   um slide com um link escaneável.
 ---
@@ -27,7 +27,7 @@ O QR é gerado **localmente, ao criar o slide**, e **embutido como SVG inline** 
 
 Receita (executada na criação do slide):
 
-1. **Instale o pacote uma vez** numa pasta temporária reaproveitável (ex.: `%TEMP%/mira-qr`). Se já existir `node_modules/qrcode` lá, pule esta etapa.
+1. **Instale o pacote uma vez** numa pasta temporária reaproveitável (ex.: `%TEMP%mira-qr`). Se já existir `node_modules/qrcode` lá, pule esta etapa.
    ```
    npm install qrcode --no-save --prefix "<pasta-temp>"
    ```

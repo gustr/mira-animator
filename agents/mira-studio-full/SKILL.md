@@ -9,11 +9,11 @@ description: >-
   título e animação declarativa linha/orbita por cabeçalho), o teleprompter em
   overlay fica fora do vídeo via Element Capture e a gravação nativa sai em MP4
   full-hd pela tecla R, com painel de encoder, câmera, microfone e gravação
-  direta no disco. Use SEMPRE que o usuário disser /mira-studio-full, deck 16:9
+  direta no disco. Use SEMPRE que o usuário disser mira-studio-full, deck 16:9
   com câmera, videoaula com câmera embutida, studio horizontal, gravar aula em
   full hd, terços com câmera, ou pedir slides horizontais que misturam câmera e
   animação num vídeo 16:9. Para vídeo VERTICAL 9:16 (Reels, Shorts, TikTok),
-  use /mira-studio.
+  use mira-studio.
 ---
 
 # Skill: Mira Studio Full (16:9 com câmera embutida, gravação nativa)
@@ -35,9 +35,9 @@ Cria decks horizontais 16:9 full-hd para gravação de videoaula em que o aprese
 
 Um quadro 16:9 cravado à janela (letterbox `#333333` quando a tela não é 16:9) chamado `index-16x9.html`, onde cada `body > section` declara `data-layout="camera|thirds|full"`, os slides NASCEM do `roteiro.md` (layout, título e animação `linha:`/`orbita:` por cabeçalho; texto da fala sincronizando ao vivo), a webcam entra ao vivo pelas `.cam-area` (`mira/mira-camera.js`), o teleprompter em overlay fica FORA do vídeo via Element Capture, e a tecla **R** grava um MP4 1920x1080 direto no disco pelo `mira/mira-record-16x9.js`, sem OBS.
 
-## Diferenças para o /mira-studio (não confunda)
+## Diferenças para o mira-studio (não confunda)
 
-| | `/mira-studio` | `/mira-studio-full` |
+| | `mira-studio` | `mira-studio-full` |
 |---|---|---|
 | Formato | 9:16 vertical (coluna) | 16:9 horizontal (quadro cobre a janela) |
 | Arquivo | `index.html` | `index-16x9.html` |
@@ -47,7 +47,7 @@ Um quadro 16:9 cravado à janela (letterbox `#333333` quando a tela não é 16:9
 | Painel de gravação | na margem, fora da coluna | SOBRE o slide (some do vídeo via Element Capture) |
 | Launcher | `mira-studio-windows.bat` | `mira-studio-16x9-windows.bat` / `-apple.command` |
 
-Pedido de vertical/Reels/Shorts dentro desta skill: aponte para `/mira-studio`.
+Pedido de vertical/Reels/Shorts dentro desta skill: aponte para `mira-studio`.
 
 ## Dimensão (o bloco de formato canônico)
 
@@ -147,7 +147,7 @@ Fontes canônicas em `templates/studio/`: os launchers vão para a RAIZ do deck 
 
 ## Transição padrão: dissolve fora da gravação
 
-Igual ao `/mira-studio`: bloco `=== DISSOLVE` (View Transitions same-document, 0.55s) com `view-transition-name` para CADA UI fixa (`#mrc-panel`, `.cam-notice`, `#mira-prompter`, `#tp-ov-wrap`), helper `dissolve(jump)` com fallback e `scrollIntoView({ behavior: 'instant' })`. Durante a gravação (`html[data-mira-recording]`) a navegação chama `jump()` direto, sem `startViewTransition`, emitindo antes o evento `mira-navigation` com `{from, to, at}`.
+Igual ao `mira-studio`: bloco `=== DISSOLVE` (View Transitions same-document, 0.55s) com `view-transition-name` para CADA UI fixa (`#mrc-panel`, `.cam-notice`, `#mira-prompter`, `#tp-ov-wrap`), helper `dissolve(jump)` com fallback e `scrollIntoView({ behavior: 'instant' })`. Durante a gravação (`html[data-mira-recording]`) a navegação chama `jump()` direto, sem `startViewTransition`, emitindo antes o evento `mira-navigation` com `{from, to, at}`.
 
 ## Teclas do deck (documente na entrega)
 

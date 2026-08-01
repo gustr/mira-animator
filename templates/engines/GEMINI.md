@@ -5,7 +5,7 @@ Esta pasta é uma instalação do **Mira**: agentes e templates para criar apres
 ## Regras para o agente
 
 1. **Fontes vinculadas**: o conteúdo das apresentações vem das fontes listadas em `mira.config.json` (`sources[]`). Leia das fontes, mas NUNCA crie, edite ou apague arquivos dentro delas. Todo output vai para `decks/`.
-2. **Pipeline**: para criar slides, siga a ordem: `/mira-extract` → `/mira-planner` → `/mira-copywriter` → `/mira-builder` + `/mira-animator` → `/mira-validator`.
+2. **Pipeline**: para criar slides, siga a ordem: `mira-extract` → `mira-planner` → `mira-copywriter` → `mira-builder` + `mira-animator` → `mira-validator`.
 3. **Regra zero de animação**: toda animação ENTRA com coreografia e DEPOIS continua em loop interno perpétuo. Animação estática é proibida.
 4. **Tema**: o tema padrão deste projeto é `{{DEFAULT_THEME}}`. Use SEMPRE as CSS variables do tema (`var(--mira-primary)` etc.) — nunca cores hardcoded. Temas em `mira-templates/themes/`.
 5. **Idioma**: siga `_shared/idioma.md` — todo texto visível em português brasileiro com acentuação 100% correta.

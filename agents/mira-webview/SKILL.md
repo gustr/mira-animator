@@ -8,7 +8,7 @@ description: >-
   controle ao deck) e sites que bloqueiam incorporação por X-Frame-Options ou CSP
   frame-ancestors (fallback com link, ou baixar o site para assets/webview/ e
   rodar offline por file protocol). Herda a Regra Zero do mira-animator. Use
-  SEMPRE que o usuário disser /mira-webview, webview, embutir site, colocar um
+  SEMPRE que o usuário disser mira-webview, webview, embutir site, colocar um
   site no slide, site dentro do slide, iframe no slide, incorporar página, mostrar
   um site na apresentação, abrir um site no deck, ou pedir um slide que seja uma
   página web ao vivo.

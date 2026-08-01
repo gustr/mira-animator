@@ -1,18 +1,18 @@
 ---
 name: mira-planner
 description: >-
-  Planeja o conteúdo de apresentações em slides HTML: analisa um capítulo (LaTeX, PDF ou texto) e gera um plano de slides antes da montagem visual. Use SEMPRE que a skill /mira-builder for acionada, ou quando o usuário quiser planejar o conteúdo de uma apresentação, definir quantos slides criar, ou revisar a estrutura antes de gerar o HTML.
+  Planeja o conteúdo de apresentações em slides HTML: analisa um capítulo (LaTeX, PDF ou texto) e gera um plano de slides antes da montagem visual. Use SEMPRE que a skill mira-builder for acionada, ou quando o usuário quiser planejar o conteúdo de uma apresentação, definir quantos slides criar, ou revisar a estrutura antes de gerar o HTML.
 ---
 
 # Skill: Planejador de Conteúdo para Slides
 
 ## Objetivo
 
-Analisar o conteúdo-fonte de um capítulo e produzir um plano estruturado de slides que será usado pela skill `/mira-builder` para montar o HTML final. O plano garante que o conteúdo seja bem distribuído, visualmente variado e aprovado pelo usuário antes da geração.
+Analisar o conteúdo-fonte de um capítulo e produzir um plano estruturado de slides que será usado pela skill `mira-builder` para montar o HTML final. O plano garante que o conteúdo seja bem distribuído, visualmente variado e aprovado pelo usuário antes da geração.
 
 ## Quando esta skill é chamada
 
-1. **Automaticamente** pela `/mira-builder` antes de gerar qualquer HTML
+1. **Automaticamente** pela `mira-builder` antes de gerar qualquer HTML
 2. **Diretamente** pelo usuário quando quer planejar uma apresentação
 
 ## Fluxo de Execução
@@ -20,7 +20,7 @@ Analisar o conteúdo-fonte de um capítulo e produzir um plano estruturado de sl
 ### Passo 1: Identificar a fonte de conteúdo
 
 Localize o conteúdo do capítulo. As fontes possíveis são:
-- `decks/<deck>/briefing.md` (gerado pelo /mira-extract a partir de uma fonte vinculada — PREFERENCIAL)
+- `decks/<deck>/briefing.md` (gerado pelo mira-extract a partir de uma fonte vinculada — PREFERENCIAL)
 - Arquivo apontado diretamente pelo usuário (LaTeX, PDF, Markdown ou texto)
 - PDF do capítulo na raiz do projeto
 - Texto fornecido diretamente pelo usuário
@@ -30,10 +30,10 @@ Leia o conteúdo completo para entender os temas, seções e subseções.
 ### Passo 2: Inventariar os assets visuais
 
 1. **Imagens:** Liste as imagens disponíveis em `decks/<deck>/assets/` e as sugeridas no briefing
-2. **Vídeos:** Leia `video_lista.md` (dentro da skill `/mira-builder`) e selecione:
+2. **Vídeos:** Leia `video_lista.md` (dentro da skill `mira-builder`) e selecione:
    - 1 vídeo para o header (o mais adequado ao tema do capítulo)
    - 0-3 vídeos opcionais para cards internos (os menos distrativos)
-3. **Imagens faltantes:** Identifique se algum slide precisa de uma imagem que não existe. Anote para que a `/mira-builder` possa chamar a `/mira-visuals`
+3. **Imagens faltantes:** Identifique se algum slide precisa de uma imagem que não existe. Anote para que a `mira-builder` possa chamar a `mira-visuals`
 
 ### Passo 3: Gerar o plano de slides
 
@@ -101,16 +101,16 @@ Pergunte ao usuário:
 Se o usuário pediu para criar "sem feedback", "direto", "sem confirmação", "crie tudo", ou expressão similar:
 - **Gere o plano normalmente** (ele é necessário para a qualidade do output)
 - **NÃO apresente ao usuário** para aprovação
-- **Prossiga direto** para o `/mira-copywriter` com o plano pronto
+- **Prossiga direto** para o `mira-copywriter` com o plano pronto
 - Neste modo, use as regras de composição como guia autônomo
 
 ### Passo 6: Refinamento de Copy (OBRIGATÓRIO)
 
-Após o plano ser aprovado (ou gerado em modo sem feedback), **chame a skill `/mira-copywriter`** para refinar títulos, descrições e seleção de imagens antes de passar para o `/mira-builder`.
+Após o plano ser aprovado (ou gerado em modo sem feedback), **chame a skill `mira-copywriter`** para refinar títulos, descrições e seleção de imagens antes de passar para o `mira-builder`.
 
 ## Saída
 
-O plano é um documento intermediário, não salvo em arquivo: passa para o `/mira-copywriter` (refinamento) e depois para a `/mira-builder` (contexto de geração). Deve conter:
+O plano é um documento intermediário, não salvo em arquivo: passa para o `mira-copywriter` (refinamento) e depois para a `mira-builder` (contexto de geração). Deve conter:
 
 1. Vídeo escolhido para o header
 2. Lista ordenada de slides com template + conteúdo

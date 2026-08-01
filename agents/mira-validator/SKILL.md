@@ -1,20 +1,20 @@
 ---
 name: mira-validator
-description: Valida o HTML gerado pela /mira-builder, checando conformidade visual, estrutural e de assets. Use SEMPRE que a /mira-builder terminar de gerar um index.html, ou quando o usuário quiser verificar a qualidade de uma apresentação existente, revisar se os slides seguem o padrão, ou diagnosticar problemas visuais em slides já criados.
+description: Valida o HTML gerado pela mira-builder, checando conformidade visual, estrutural e de assets. Use SEMPRE que a mira-builder terminar de gerar um index.html, ou quando o usuário quiser verificar a qualidade de uma apresentação existente, revisar se os slides seguem o padrão, ou diagnosticar problemas visuais em slides já criados.
 ---
 
 # Skill: Validador de Slides
 
 ## Objetivo
 
-Inspecionar o `index.html` gerado pela `/mira-builder` e produzir um relatório de conformidade: estilo, assets, estrutura HTML e boas práticas do padrão do projeto. Chamada automaticamente pela `/mira-builder` após gerar o HTML, ou manualmente para validar uma apresentação existente.
+Inspecionar o `index.html` gerado pela `mira-builder` e produzir um relatório de conformidade: estilo, assets, estrutura HTML e boas práticas do padrão do projeto. Chamada automaticamente pela `mira-builder` após gerar o HTML, ou manualmente para validar uma apresentação existente.
 
 ## Fluxo de Execução
 
 ### Passo 1: Localizar o arquivo
 
 Identifique o `index.html` a validar:
-- Chamado pela `/mira-builder`: caminho conhecido `decks/<deck>/index.html`
+- Chamado pela `mira-builder`: caminho conhecido `decks/<deck>/index.html`
 - Chamado pelo usuário: pergunte qual capítulo ou aceite o caminho direto
 
 ### Passo 2: Ler o HTML completo

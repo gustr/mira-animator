@@ -6,8 +6,8 @@ description: >-
   time, editável ao vivo (mover, setas/zonas/paint), com jogadas gravadas e
   reproduzidas por quadros-chave (tecla R) e salvas como JSON. Com times reais,
   valide 4 atributos por titular: nome, número, posição e aparência.
-  /mira-vertical gira o campo (tecla
-  V). Use SEMPRE que o usuário disser /mira-tactics, mesa tática, quadro tático,
+  mira-vertical gira o campo (tecla
+  V). Use SEMPRE que o usuário disser mira-tactics, mesa tática, quadro tático,
   prancheta tática, escalação, formação de time, campo de futebol com jogadores,
   montar a jogada, replay de jogada, posicionar os jogadores, tabuleiro tático,
   Magic Wall, ou pedir um slide com um campo e peças/jogadores posicionados.
@@ -154,7 +154,7 @@ As jogadas são ARQUIVOS `.json` na pasta `data/` do deck (`decks/<nome>/data/<s
 
 Ids de jogador são sequenciais na ordem da config (time 1 depois time 2); coordenadas u,v normalizadas 0..1. Escrita/leitura via File System Access API do Chrome: **ao apertar `R`, a lista de jogadas carrega automaticamente da pasta `data/`** (na primeira vez o picker abre sozinho e o usuário confirma; conectada, vale a sessão inteira). Jogada carregada (▶) fica com o nome pré-preenchido, então 💾 sobrescreve o mesmo arquivo; cada linha da lista tem 💾 próprio. Fallback sem a API: 💾 baixa o .json e ⇪ importa um avulso. Esse JSON é também o contrato de saída do futuro pipeline vídeo→jogada (YOLO; ver `dev/brainstormings/BRAINSTORM_VIDEO_PARA_JOGADA.md`): **não quebrar o schema**. Um exemplo embarcado vive em `mira-templates/decks/mesa-tatica/data/vini-correndo.json`.
 
-## Vertical (/mira-vertical)
+## Vertical (mira-vertical)
 
 Não aplique o reflow genérico da skill `mira-vertical`: aqui o campo apenas **gira 90 graus**. Três formas: `orientation: 'vertical'` na CONFIG, `?vertical=1` na URL, ou tecla `V` ao vivo. A formação é preservada; não crie arquivo novo só para virar.
 

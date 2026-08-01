@@ -5,16 +5,16 @@ description: >-
   múltipla escolha num Google Forms; o slide lê as respostas via Google Sheets
   gviz/JSONP. Diferente do mira-survey, tem resposta correta, revelação
   controlada pelo apresentador e percentuais que só aparecem após revelar. Use
-  SEMPRE que o usuário disser /mira-quiz, quiz ao vivo, pergunta com resposta
+  SEMPRE que o usuário disser mira-quiz, quiz ao vivo, pergunta com resposta
   correta, revelar resposta, ranking do quiz, quiz com QR, quiz tipo Mentimeter,
   quiz tipo Slido, ou pedir um slide onde a plateia responde pelo celular e a
   resposta correta é revelada no palco. Para enquete sem resposta correta use
-  /mira-survey; para QR simples use /mira-qrcode.
+  mira-survey; para QR simples use mira-qrcode.
 ---
 
 # Skill: Quiz ao vivo no slide
 
-> **Fonte da verdade:** decisões congeladas em `BRAINSTORM_MIRA_QUIZ.md` (2026-06-30). O `/mira-quiz` reaproveita a arquitetura validada do `mira-survey`: Google Forms como interface, Google Sheets como fonte viva e leitura pelo endpoint `gviz` com JSONP para funcionar por `file://`.
+> **Fonte da verdade:** decisões congeladas em `BRAINSTORM_MIRA_QUIZ.md` (2026-06-30). O `mira-quiz` reaproveita a arquitetura validada do `mira-survey`: Google Forms como interface, Google Sheets como fonte viva e leitura pelo endpoint `gviz` com JSONP para funcionar por `file://`.
 
 ## Modelo mental
 
@@ -71,7 +71,7 @@ Se vier `google.visualization.Query.setResponse({...})` com `"status":"ok"`, a p
 
 ## QR-code local
 
-O QR do link de votação é gerado localmente e embutido como SVG inline, igual ao `/mira-qrcode` e ao `/mira-survey`. Não use `npx qrcode`, API externa nem CDN.
+O QR do link de votação é gerado localmente e embutido como SVG inline, igual ao `mira-qrcode` e ao `mira-survey`. Não use `npx qrcode`, API externa nem CDN.
 
 1. Instale o pacote uma vez numa pasta temp reaproveitável, se ainda não existir:
 

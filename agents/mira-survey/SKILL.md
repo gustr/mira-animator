@@ -5,11 +5,11 @@ description: >-
   Google Forms, e o resultado se atualiza em TEMPO REAL no slide (donut 3D
   girando ou barras). Recebe dois links — o de votação (vira o QR gerado local)
   e o da planilha de respostas (o slide lê a contagem via endpoint gviz/JSONP).
-  Use SEMPRE que o usuário disser /mira-survey, enquete, enquete ao vivo,
+  Use SEMPRE que o usuário disser mira-survey, enquete, enquete ao vivo,
   votação em tempo real, poll, resultado ao vivo no slide, QR de enquete, a
   plateia vota e o slide atualiza, tipo Mentimeter, tipo Slido, ou pedir um
   slide que mostra votação em tempo real. Para um QR sem votação use
-  /mira-qrcode; para um gráfico estático use /mira-chart.
+  mira-qrcode; para um gráfico estático use mira-chart.
 ---
 
 # Skill: Enquete ao vivo no slide (QR + resultado em tempo real)
@@ -65,9 +65,9 @@ Assuma **uma pergunta de múltipla escolha** (planilha com 2 colunas: carimbo de
 
 **Nunca** use o endpoint "Publicar na web → CSV" (`/pub?output=csv`) para ler os votos: ele é **cacheado pelo Google por até ~5 minutos**, e o "tempo real" viraria mentira (votos com minutos de atraso). Use **só o `gviz`**, que lê o estado vivo. A leitura é por **JSONP** (injeção de `<script>` com `responseHandler`), que **fura o CORS** e funciona com o deck aberto por `file://`.
 
-## Passo 2: gerar o QR-code localmente (jeito do /mira-qrcode)
+## Passo 2: gerar o QR-code localmente (jeito do mira-qrcode)
 
-O QR do **link de votação** é gerado **localmente** e embutido como **SVG inline**, sem API externa nem CDN. Receita (igual ao `/mira-qrcode`; **não** use `npx qrcode`, que trava no Windows):
+O QR do **link de votação** é gerado **localmente** e embutido como **SVG inline**, sem API externa nem CDN. Receita (igual ao `mira-qrcode`; **não** use `npx qrcode`, que trava no Windows):
 
 1. Instale o pacote uma vez numa pasta temp reaproveitável (pule se já existir):
    ```

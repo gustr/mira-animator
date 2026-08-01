@@ -1,9 +1,9 @@
 ---
 name: mira-copywriter
 description: >
-  Diretor criativo que refina o plano de slides do /mira-planner: reescreve títulos,
+  Diretor criativo que refina o plano de slides do mira-planner: reescreve títulos,
   descrições e conteúdo com técnicas de copywriting e avalia/melhora as imagens, chamando
-  /mira-visuals para gerar as que faltam. Use SEMPRE que o /mira-planner terminar de gerar
+  mira-visuals para gerar as que faltam. Use SEMPRE que o mira-planner terminar de gerar
   um plano, ou quando o usuário quiser melhorar o texto de uma apresentação, refinar as
   frases dos slides, aplicar copywriting, ou reescrever conteúdo de slides para ficar mais impactante.
 ---
@@ -12,11 +12,11 @@ description: >
 
 ## Objetivo
 
-Transformar o plano de slides do `/mira-planner` em conteúdo de alto impacto, refinando cada slide em três dimensões: texto (copywriting), visual (seleção e criação de imagens) e narrativa (arco da apresentação).
+Transformar o plano de slides do `mira-planner` em conteúdo de alto impacto, refinando cada slide em três dimensões: texto (copywriting), visual (seleção e criação de imagens) e narrativa (arco da apresentação).
 
 ## Quando esta skill é chamada
 
-1. **Automaticamente** pelo `/mira-planner` após gerar o plano aprovado
+1. **Automaticamente** pelo `mira-planner` após gerar o plano aprovado
 2. **Manualmente** pelo usuário para refinar slides existentes
 
 ## Principios de Copywriting para Slides
@@ -43,7 +43,7 @@ Slides não são artigos. Cada card tem 3-5 segundos para capturar atenção e f
 
 ### Passo 1: Receber o plano
 
-Do `/mira-planner`, receba:
+Do `mira-planner`, receba:
 - Lista de slides com template, conteúdo resumido e fonte no capítulo
 - Imagens existentes em `decks/<deck>/assets/`
 - Vídeo escolhido para o header
@@ -73,7 +73,7 @@ Para cada slide, produza uma versão refinada:
 - **Subtitulo:** [contexto complementar, max 12 palavras]
 - **Conteudo:** [texto refinado, dados formatados, listas com bullets impactantes]
 - **Icone Lucide:** [escolha intencional que reforce o conceito]
-- **Imagem:** [existente em decks/<deck>/assets/ | a gerar via /mira-visuals | nenhuma]
+- **Imagem:** [existente em decks/<deck>/assets/ | a gerar via mira-visuals | nenhuma]
 - **Nota de copy:** [justificativa curta da escolha criativa]
 ```
 
@@ -100,7 +100,7 @@ Para cada slide que usa ou poderia usar imagem:
 
 1. **Imagem existente em `decks/<deck>/assets/`?** Avalie se é a melhor opção para o slide refinado. Se o novo ângulo de copy pede outra imagem, anote.
 
-2. **Imagem necessária mas inexistente?** Gere um briefing para o `/mira-visuals`:
+2. **Imagem necessária mas inexistente?** Gere um briefing para o `mira-visuals`:
    - Descreva o conceito visual desejado
    - Indique se deve ser fullwidth (diagrama/gráfico) ou título NS5 (foto/cena)
    - Sugira o pipeline (Gemini para fotos, D3 para diagramas)
@@ -126,21 +126,21 @@ Formate como tabela comparativa (antes/depois):
 | 2 | Custos         | Onde o Dinheiro Vai | card_d3 | a gerar |
 | ... | | | | |
 
-## Imagens a gerar (via /mira-visuals)
+## Imagens a gerar (via mira-visuals)
 1. [descricao] → `decks/<deck>/assets/nome-arquivo.png`
 2. ...
 ```
 
 Pergunte ao usuário:
 - "Refinei o conteúdo dos **XX slides**. As mudanças principais são: [lista]. Aprova?"
-- "Identifiquei **X imagens** que precisam ser criadas. Posso chamar o /mira-visuals?"
+- "Identifiquei **X imagens** que precisam ser criadas. Posso chamar o mira-visuals?"
 
 ### Passo 6: Modo sem feedback
 
 Se o usuário pediu "sem feedback", "direto", "sem confirmação" ou similar:
 - Aplique o refinamento sem apresentar para aprovação
-- Chame o `/mira-visuals` automaticamente para imagens faltantes
-- Passe o plano refinado direto para o `/mira-builder`
+- Chame o `mira-visuals` automaticamente para imagens faltantes
+- Passe o plano refinado direto para o `mira-builder`
 
 ## Exemplo de transformação
 
@@ -169,7 +169,7 @@ Slide 3: O Preco de "Depois A Gente Arruma"
 ## Integração no pipeline
 
 ```
-/mira-planner → /mira-copywriter → /mira-builder → /mira-validator
+mira-planner → mira-copywriter → mira-builder → mira-validator
 ```
 
 O copywriter NÃO altera templates nem quantidade de slides (exceto se justificado por reorganização narrativa). Refina o conteúdo textual e visual dentro da estrutura definida pelo planejador.

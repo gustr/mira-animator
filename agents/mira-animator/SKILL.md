@@ -1,7 +1,7 @@
 ---
 name: mira-animator
 description: >-
-  Cria e evolui a animação de um slide como METÁFORA visual animada (o M de MIRA): destila o conceito, acha uma analogia concreta do cotidiano e a anima com loop interno obrigatório, em D3.js v7+ ou CSS 3D, no padrão dos decks de mira-templates/decks/ (glass-card, icon-hero, attribute-pills, replay-btn). Dois modos, CRIAR um slide animado novo e SUBSTITUIR a animação de um slide existente no lugar. Use SEMPRE que o usuário disser "/mira-animator", "criar slide animado", "novo slide com animação", "adicionar card com D3", "anima essa figura", "transforma isso num slide animado", "slide criativo para o deck", "looping na animação", "animação contínua", "metáfora animada", "transforma em metáfora", "cria uma analogia", "vira metáfora", "quero uma metáfora pra esse conceito", "metáfora visual", ou pedir para animar, reanimar ou reexpressar um conceito do deck.
+  Cria e evolui a animação de um slide como METÁFORA visual animada (o M de MIRA): destila o conceito, acha uma analogia concreta do cotidiano e a anima com loop interno obrigatório, em D3.js v7+ ou CSS 3D, no padrão dos decks de mira-templates/decks/ (glass-card, icon-hero, attribute-pills, replay-btn). Dois modos, CRIAR um slide animado novo e SUBSTITUIR a animação de um slide existente no lugar. Use SEMPRE que o usuário disser "mira-animator", "criar slide animado", "novo slide com animação", "adicionar card com D3", "anima essa figura", "transforma isso num slide animado", "slide criativo para o deck", "looping na animação", "animação contínua", "metáfora animada", "transforma em metáfora", "cria uma analogia", "vira metáfora", "quero uma metáfora pra esse conceito", "metáfora visual", ou pedir para animar, reanimar ou reexpressar um conceito do deck.
 ---
 
 # Skill: Metáfora Animada com Looping Interno
@@ -134,7 +134,7 @@ O círculo (dot, partícula, satélite, anel, pulso radial) é legítimo só par
 - **O ícone é o ator do loop**: age, sofre a consequência e se recupera dentro da beat sheet. Parado no centro é proibido. Evite resolver o loop com órbita ou pulso, que é a muleta que esta regra veio corrigir.
 - **Cor da paleta do deck, preenchimento cheio.** No deck card laranja/preto, recolore para laranja e neutros. Nunca cor fora do tema num deck card.
 - **Fonte aberta apenas**, licenças MIT, Apache-2.0, CC0 ou CC-BY: Google Material Symbols (eixo *fill*) ou API do Iconify. Prefira path único, viewBox `0 0 24 24`. Embuta inline, o deck roda offline por `file://`. Atribuição no `CREDITS.md` se a licença pedir; recuse IP protegida e sugira arte original.
-- Slide inteiro de morph de ícones já é o `/mira-icon-morph`.
+- Slide inteiro de morph de ícones já é o `mira-icon-morph`.
 
 ## Texto e título
 
@@ -176,9 +176,9 @@ Capa e encerramento trocam `.slide-main` por `.slide-centro` (texto centrado, se
 - **Componha no centro do palco**, não abaixo dele: aqui não há header sobreposto para desviar.
 - **Os 50px de padding do `.slide-main` são área segura.** Nada encosta na borda do quadro.
 - **UMA cor de marca dominante**, lida de `--mira-primary` / `--mira-accent-2`. Sem arco-íris.
-- **Sem camada cinematográfica.** Este template não tem brasas nem vinheta; o fundo é preto limpo. Quem quer o clima de gravação usa `/mira-studio-full`.
+- **Sem camada cinematográfica.** Este template não tem brasas nem vinheta; o fundo é preto limpo. Quem quer o clima de gravação usa `mira-studio-full`.
 
-> **Atenção ao tamanho.** O palco aqui é bem maior que o palco dentro de um card do `aula-capitulo`. Uma composição calibrada em 3/10 para card fica pequena e perdida aqui. Componha para preencher, e trate o `@MIRA:SIZE` deste template como escala própria (ver `/mira-size-animator`).
+> **Atenção ao tamanho.** O palco aqui é bem maior que o palco dentro de um card do `aula-capitulo`. Uma composição calibrada em 3/10 para card fica pequena e perdida aqui. Componha para preencher, e trate o `@MIRA:SIZE` deste template como escala própria (ver `mira-size-animator`).
 
 ## Estrutura obrigatória do card
 

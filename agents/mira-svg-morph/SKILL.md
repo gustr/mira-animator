@@ -7,7 +7,7 @@ description: >-
   ordem do morph; a skill inline os paths com ids únicos, converte formas
   não-path e monta a timeline em loop. Card limpo, laranja FF904D, herda a Regra
   Zero e respeita prefers-reduced-motion. Use SEMPRE que o usuário disser
-  /mira-svg-morph, morfa esse svg no outro, uma forma virando outra, morphing de
+  mira-svg-morph, morfa esse svg no outro, uma forma virando outra, morphing de
   svg, transição de forma, faz um ícone virar outro, ou der dois ou mais SVGs
   pedindo um virar o outro. Quando o usuário só descreve em palavras, use
   mira-icon-morph.

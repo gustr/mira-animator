@@ -1,16 +1,16 @@
 ---
 name: mira-image-template
 description: >-
-  Cria um NOVO template de deck do Mira a partir de imagem(ns) de referência (prints de slides e/ou logomarca): reconhece o design system e a disposição dos elementos e salva o esqueleto index.html (design system no bloco @MIRA:THEME) mais o tema em mira-templates/, para aparecer no /mira-new. Use SEMPRE que o usuário disser "/mira-image-template", "criar template a partir de imagem", "template a partir desse print", "transforma essa tela em template", "monta um template com essa identidade", "usa essa logomarca como template", "extrai o design system dessa imagem", "novo template de deck a partir de imagem", ou anexar imagens pedindo para virarem um template/identidade de slides.
+  Cria um NOVO template de deck do Mira a partir de imagem(ns) de referência (prints de slides e/ou logomarca): reconhece o design system e a disposição dos elementos e salva o esqueleto index.html (design system no bloco @MIRA:THEME) mais o tema em mira-templates/, para aparecer no mira-new. Use SEMPRE que o usuário disser "mira-image-template", "criar template a partir de imagem", "template a partir desse print", "transforma essa tela em template", "monta um template com essa identidade", "usa essa logomarca como template", "extrai o design system dessa imagem", "novo template de deck a partir de imagem", ou anexar imagens pedindo para virarem um template/identidade de slides.
 ---
 
 # Skill: Template a partir de Imagem (Mira)
 
 ## Objetivo
 
-Transformar **imagem(ns) de referência** (prints de slides e/ou logomarca) em um **template de deck reutilizável** do Mira: reconhecer o **design system** e a **disposição dos elementos**, e produzir um template nomeado que o `/mira-new` passa a oferecer.
+Transformar **imagem(ns) de referência** (prints de slides e/ou logomarca) em um **template de deck reutilizável** do Mira: reconhecer o **design system** e a **disposição dos elementos**, e produzir um template nomeado que o `mira-new` passa a oferecer.
 
-Pertence ao grupo **Agentes visuais e dados** (ao lado de `/mira-visuals`, `/mira-chart`, `/mira-img-animator`, `/mira-image-prompt`).
+Pertence ao grupo **Agentes visuais e dados** (ao lado de `mira-visuals`, `mira-chart`, `mira-img-animator`, `mira-image-prompt`).
 
 ## REGRA ZERO: fidelidade à referência
 
@@ -18,7 +18,7 @@ O template **obedece** à imagem, não a reinventa. Cores, fundo, contraste, tip
 
 ## Regra de ouro (escopo de escrita)
 
-Tudo o que esta skill cria vive **dentro de `mira-templates/`**: o tema em `mira-templates/themes/<nome>.css` e o esqueleto em `mira-templates/decks/<nome>/index.html`. Esta skill **cria o template, não cria decks** (isso é o `/mira-new`).
+Tudo o que esta skill cria vive **dentro de `mira-templates/`**: o tema em `mira-templates/themes/<nome>.css` e o esqueleto em `mira-templates/decks/<nome>/index.html`. Esta skill **cria o template, não cria decks** (isso é o `mira-new`).
 
 ## Fluxo de Execução
 
@@ -83,12 +83,12 @@ O tema é só o bloco `:root` com o **contrato de variáveis** do Mira (a estrut
 | `--mira-stage-glow` | primária a 6%: `rgba(R, G, B, 0.06)` |
 | `--mira-accent-2` | primária clareada ~35% com branco: para cada componente, `novo = round(C + (255 - C) * 0.35)`, em hex |
 
-Onde `R, G, B` são os componentes da primária e `Tr, Tg, Tb` os do texto principal. Esse esquema garante contraste em tema claro e escuro e mantém compatibilidade com o `base.css` e com o override de cor do `/mira-new`.
+Onde `R, G, B` são os componentes da primária e `Tr, Tg, Tb` os do texto principal. Esse esquema garante contraste em tema claro e escuro e mantém compatibilidade com o `base.css` e com o override de cor do `mira-new`.
 
 Escreva o arquivo com um cabeçalho de comentário curto:
 
 ```css
-/* MIRA THEME: <nome> (gerado por /mira-image-template a partir de imagem)
+/* MIRA THEME: <nome> (gerado por mira-image-template a partir de imagem)
    Design system reconhecido: <1 linha descrevendo a referência>. */
 :root {
     --mira-primary: #RRGGBB;
@@ -100,14 +100,14 @@ Escreva o arquivo com um cabeçalho de comentário curto:
 
 Não escreva o esqueleto do zero. **Clone** um esqueleto existente como base estrutural (use `mira-templates/decks/aula-capitulo/index.html` por padrão, ou o que mais se parecer com o print) e adapte:
 
-1. **Embuta o design system** entre os marcadores `@MIRA:THEME`: o conteúdo de `mira-templates/themes/<nome>.css` **seguido de** `mira-templates/themes/base.css`, entre `/* @MIRA:THEME:START */` e `/* @MIRA:THEME:END */`. Assim o template abre sozinho (`file://`) e continua compatível com a injeção de tema do `/mira-new`.
+1. **Embuta o design system** entre os marcadores `@MIRA:THEME`: o conteúdo de `mira-templates/themes/<nome>.css` **seguido de** `mira-templates/themes/base.css`, entre `/* @MIRA:THEME:START */` e `/* @MIRA:THEME:END */`. Assim o template abre sozinho (`file://`) e continua compatível com a injeção de tema do `mira-new`.
 2. **Obedeça à disposição do print** (quando houver): posição do título/subtítulo, presença e lugar das pílulas, grade do conteúdo, proporções e margens, mantendo o palco 16:9. Não invente seções ausentes na referência nem remova a espinha que o pipeline espera (cabeçalho, palco de conteúdo, rodapé).
 3. **Tipografia** (se diferente de Inter): troque o `<link>` da Google Font no `<head>` pela fonte reconhecida e adicione, logo após o `base.css` dentro do bloco `@MIRA:THEME`, um override curto `body { font-family: '<Fonte>', sans-serif; }`. Se a fonte for Inter, não mexa.
 4. Atualize o `<title>` para `Mira — Template: <Nome>`.
 
 Mantenha os mesmos CDNs e a estrutura `<head>` do esqueleto base (Tailwind, AOS, Lucide, D3) para o template seguir compatível com o pipeline.
 
-### Passo 6: Confirmar e apontar para o /mira-new
+### Passo 6: Confirmar e apontar para o mira-new
 
 Mostre o resumo do que foi salvo:
 
@@ -116,19 +116,19 @@ Template criado: <nome>
   Esqueleto: mira-templates/decks/<nome>/index.html
   Tema (design system): mira-templates/themes/<nome>.css
 
-Já disponível no /mira-new, junto com os templates existentes.
+Já disponível no mira-new, junto com os templates existentes.
 O tema "<nome>" é o padrão natural deste template (a identidade que veio da imagem).
 ```
 
 Depois ofereça o próximo passo (não execute sem confirmar):
 
-> "Pronto. Quer criar um deck agora com esse template? Posso acionar o /mira-new."
+> "Pronto. Quer criar um deck agora com esse template? Posso acionar o mira-new."
 
 ## Regras Inegociáveis
 
 - Escreva **apenas** dentro de `mira-templates/` (`themes/<nome>.css` e `decks/<nome>/index.html`). Cria template, não deck.
 - O tema define **todas** as variáveis `--mira-*` do contrato; o `base.css` é embutido sem alteração estrutural.
 - Fidelidade à referência (REGRA ZERO): nada de identidade ou layout que contradiga a imagem.
-- O `<nome>` do tema e do deck é o **mesmo slug**, para o `/mira-new` casar template e design system.
+- O `<nome>` do tema e do deck é o **mesmo slug**, para o `mira-new` casar template e design system.
 - Texto visível em português brasileiro com acentuação correta. Proibido travessão (—); use vírgula ou dois-pontos.
 - Regra de idioma do projeto: ver `agents/_shared/idioma.md`.

@@ -5,7 +5,7 @@ description: >-
   (Claude Code, Codex) em fonte mono de terminal gigante sobre fundo escuro, cursor piscando estilo
   Windows, com janela deslizante quando o texto passa da tela. Aceita cor por trecho (color=#HEX),
   quebra de linha (/n) e print do texto como entrada. Zero dependências, roda por file://. Use SEMPRE
-  que o usuário disser "/mira-animated-typing", "texto digitado em zoom", "animação de
+  que o usuário disser "mira-animated-typing", "texto digitado em zoom", "animação de
   digitação", "simular digitando um comando", "prompt gigante sendo digitado", "efeito typing",
   "comando sendo escrito na tela", ou pedir uma cena de comando de agente digitado em tela cheia.
 ---
@@ -21,7 +21,7 @@ Siga `agents/_shared/idioma.md`. Todo texto visível em português brasileiro co
 ## Sintaxe de invocação
 
 ```
-/mira-animated-typing <color=#abb2f0>/mira-vertical</color> crie uma versão vertical do deck index.html
+mira-animated-typing <color=#abb2f0>mira-vertical</color> crie uma versão vertical do deck index.html
 ```
 
 - O argumento é o **texto a digitar**, na ordem exata.
@@ -132,7 +132,7 @@ Gere o `index.html` a partir deste skeleton, trocando apenas `LINES` (e o `<titl
   // "/n" no argumento vira uma nova linha; tags color=#HEX viram a cor do segmento;
   // "/p300" vira um token { pause: 300 } entre segmentos (micro pausa de 300ms).
   const LINES = [
-    [ { text: '/mira-vertical', color: '#abb2f0' },
+    [ { text: 'mira-vertical', color: '#abb2f0' },
       { text: ' crie uma versão vertical do deck index.html', color: '#ffffff' } ],
   ];
   const RIGHT_MARGIN = 100;                    // px de ancoragem do cursor à direita

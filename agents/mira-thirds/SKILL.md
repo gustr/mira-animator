@@ -8,7 +8,7 @@ description: >-
   toca no original (cria arquivo -thirds ao lado). Aplica sobre 16:9, 1:1
   (mira-squared) ou 9:16 (mira-vertical), ou cria slides do zero; lado cinza à
   direita por padrão, com opção de inverter.
-  Use SEMPRE que o usuário disser /mira-thirds, regra dos terços, rule of thirds,
+  Use SEMPRE que o usuário disser mira-thirds, regra dos terços, rule of thirds,
   composição em terços, anima à esquerda, deixa a direita livre, coluna livre,
   dois terços à esquerda, grid 3x3, espaço para texto/câmera ao lado, abre espaço
   à direita, cria um slide em terços, ou pedir a animação encostada num lado e o
@@ -17,7 +17,7 @@ description: >-
 
 # Skill: Regra dos Terços (animação preenchendo 2/3, um terço livre em cinza)
 
-Reenquadra um deck do Mira na **regra dos terços**: divide o quadro num grid 3x3 e joga o conteúdo do slide (título + animação) para as **colunas 1 e 2** (os dois terços da esquerda), deixando a **coluna 3 (direita) inteira em cinza #333, limpa**, para você sobrepor texto, lower-third ou câmera na edição. A animação é **reformulada por metáfora para preencher os 2/3**, no padrão de qualidade do `/mira-vertical`.
+Reenquadra um deck do Mira na **regra dos terços**: divide o quadro num grid 3x3 e joga o conteúdo do slide (título + animação) para as **colunas 1 e 2** (os dois terços da esquerda), deixando a **coluna 3 (direita) inteira em cinza #333, limpa**, para você sobrepor texto, lower-third ou câmera na edição. A animação é **reformulada por metáfora para preencher os 2/3**, no padrão de qualidade do `mira-vertical`.
 
 ```
    COL 1        COL 2        COL 3

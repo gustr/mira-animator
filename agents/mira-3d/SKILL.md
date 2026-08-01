@@ -6,7 +6,7 @@ description: >-
   sozinha entre três camadas: CSS 3D puro, Three.js procedural e glTF (.glb).
   Herda a Regra Zero do mira-animator (gira sozinho, pausa no arrasto e retoma);
   só a camada .glb exige servidor HTTP local. Use SEMPRE que o usuário disser
-  /mira-3d, elemento 3D, objeto 3D no slide, coloca um cérebro ou robô 3D, esfera
+  mira-3d, elemento 3D, objeto 3D no slide, coloca um cérebro ou robô 3D, esfera
   de partículas, rede de nós em 3D, carrega esse .glb, modelo glTF, ou pedir um
   slide com profundidade real e rotação.
 ---

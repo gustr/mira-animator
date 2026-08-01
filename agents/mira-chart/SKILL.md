@@ -8,8 +8,8 @@ description: >
   "gráfico de barras", "gráfico de linhas", "pizza", "scatter", "visualizar esses dados",
   "transformar esse CSV em gráfico", "recriar esse gráfico", "desenhei um gráfico",
   "fiz um rascunho", ou qualquer combinação de dados + gráfico/visualização.
-  Para imagens que não são gráficos use /mira-visuals; para animar um gráfico pronto
-  use /mira-animator.
+  Para imagens que não são gráficos use mira-visuals; para animar um gráfico pronto
+  use mira-animator.
 ---
 
 # Skill: Mira Chart, dados viram gráficos com impacto
@@ -54,7 +54,7 @@ Porta de entrada única para gráficos de dados no Mira: pega o que o usuário t
 |---|---|---|
 | Slide interativo | O gráfico vai num deck Mira | Preencher `agents/mira-builder/templates/card_d3.html` |
 | Imagem PNG | Uso fora do deck, export, thumbnail | HTML standalone + `node agents/mira-visuals/scripts/capture.cjs <in.html> <out.png> <w> <h>` |
-| Animado | Usuário pediu animação | Gerar a versão estática aqui e encadear /mira-animator |
+| Animado | Usuário pediu animação | Gerar a versão estática aqui e encadear mira-animator |
 
 ## Princípios de design (beleza, impacto, leveza)
 

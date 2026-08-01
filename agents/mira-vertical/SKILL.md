@@ -7,7 +7,7 @@ description: >-
   para vídeo vertical (Reels, Shorts, TikTok, Stories). Não toca no original:
   gera index-9x16.html ao lado, com só o título no topo e a animação num canvas
   alto, e reformula o eixo de cada animação para o retrato. Use SEMPRE que o
-  usuário disser /mira-vertical,
+  usuário disser mira-vertical,
   versão vertical, deixa vertical, formato 9:16, 1080x1920, apresentação
   vertical, para Reels, para Shorts, para Stories, para TikTok, vídeo vertical,
   modo retrato, ou cria um slide vertical.

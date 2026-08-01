@@ -7,7 +7,7 @@ description: >-
   (animação vertical estilo mira-vertical). A câmera do apresentador é embutida
   ao vivo no slide via getUserMedia (módulo mira/mira-camera.js), sem chroma
   key: no OBS basta capturar a janela. Sem câmera, a área vira verde chroma
-  #00FF00 como plano B. Use SEMPRE que o usuário disser /mira-studio,
+  #00FF00 como plano B. Use SEMPRE que o usuário disser mira-studio,
   deck para OBS, deck com câmera, slide com câmera, meio a meio, câmera
   embutida, deck para gravar vídeo comigo falando, ou pedir slides que misturam
   câmera e animação num vídeo vertical.
