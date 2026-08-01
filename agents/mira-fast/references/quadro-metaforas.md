@@ -1,18 +1,18 @@
 # Quadro de metáforas do deck (Fase 1)
 
-Este é o método em lote do `/mira-animator`, Passada 1, adaptado ao `/mira-fast`. Fonte completa e autoritativa: `agents/mira-animator/SKILL.md`. Aqui está só o que a Fase 1 executa e o que muda no contexto do enxame.
+Este é o método em lote do `mira-animator`, Passada 1, adaptado ao `mira-fast`. Fonte completa e autoritativa: `agents/mira-animator/SKILL.md`. Aqui está só o que a Fase 1 executa e o que muda no contexto do enxame.
 
 ## Por que o quadro vem antes, e centralizado
 
 Parece contradizer "nada de sequencial". Não contradiz: **a Fase 1 é o que torna a Fase 2 paralelizável.**
 
-O `/mira-animator` exige que as metáforas de um deck sejam diferentes entre si, e isso só se garante olhando todos os slides juntos. Se cada folha escolhesse a metáfora sozinha, elas colidiriam, e alguém teria que refazer depois. Como a Fase 1 entrega a metáfora já eleita para cada slide, duas folhas não têm como colidir. **A diversidade é garantida na largada, não corrigida na chegada.**
+O `mira-animator` exige que as metáforas de um deck sejam diferentes entre si, e isso só se garante olhando todos os slides juntos. Se cada folha escolhesse a metáfora sozinha, elas colidiriam, e alguém teria que refazer depois. Como a Fase 1 entrega a metáfora já eleita para cada slide, duas folhas não têm como colidir. **A diversidade é garantida na largada, não corrigida na chegada.**
 
 E o quadro é barato: é raciocínio em texto, sem código.
 
 ## Os cinco passos
 
-> O método do `/mira-animator` roda A/B de duas candidatas antes de eleger. **Isso não acontece aqui.** No `/mira-fast` a metáfora é escolhida direto e submetida aos portões; a diversidade fica por conta da distribuição de famílias e do ledger.
+> O método do `mira-animator` roda A/B de duas candidatas antes de eleger. **Isso não acontece aqui.** No `mira-fast` a metáfora é escolhida direto e submetida aos portões; a diversidade fica por conta da distribuição de famílias e do ledger.
 
 ### 1. Frase causal de cada slide
 
@@ -43,7 +43,7 @@ Com as frases lado a lado, **atribua uma família a cada slide antes de pensar e
 
 Uma metáfora por slide, dentro da família já atribuída no passo 2.
 
-> **Sem A/B.** Gerar duas candidatas e compará-las é método do `/mira-animator`, e **não roda no `/mira-fast`**. Aqui a diversidade vem de outro lugar: as famílias já foram distribuídas pelo deck antes de qualquer cena existir (passo 2), e o ledger varre as colisões no fim (passo 5). O A/B custa deliberação serial na única fase que trava o paralelismo, e entrega uma garantia que a distribuição de famílias já dá.
+> **Sem A/B.** Gerar duas candidatas e compará-las é método do `mira-animator`, e **não roda no `mira-fast`**. Aqui a diversidade vem de outro lugar: as famílias já foram distribuídas pelo deck antes de qualquer cena existir (passo 2), e o ledger varre as colisões no fim (passo 5). O A/B custa deliberação serial na única fase que trava o paralelismo, e entrega uma garantia que a distribuição de famílias já dá.
 
 Metáfora já usada em outro slide está queimada, e isso só se enxerga com o quadro montado. É por isso que a escolha acontece aqui e não dentro da folha.
 
@@ -85,12 +85,12 @@ Ao reescolher, gere uma substituta dentro da família atribuída ao slide.
 
 ## O gate humano não existe aqui
 
-O `/mira-animator` manda apresentar o quadro ao usuário antes de codar quando o deck tem mais de 4 slides. **No `/mira-fast` esse gate não se aplica**, por incompatibilidade com a proposta: parar para confirmar é perder o recurso escasso.
+O `mira-animator` manda apresentar o quadro ao usuário antes de codar quando o deck tem mais de 4 slides. **No `mira-fast` esse gate não se aplica**, por incompatibilidade com a proposta: parar para confirmar é perder o recurso escasso.
 
 A troca é consciente e tem compensação obrigatória:
 
 1. O quadro fica salvo em `decks/<slug>/references/quadro-metaforas.md`, para revisão depois.
-2. Slide que não ficou bom se conserta chamando `/mira-animator` **nele, isoladamente**, o que é barato porque o deck gerado é um deck Mira normal.
+2. Slide que não ficou bom se conserta chamando `mira-animator` **nele, isoladamente**, o que é barato porque o deck gerado é um deck Mira normal.
 
 ## Formato do `quadro-metaforas.md`
 

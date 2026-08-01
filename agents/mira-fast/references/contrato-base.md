@@ -30,7 +30,9 @@ Regras comuns:
 Depois de gravar, rode:
 
 ```text
-node .claude/skills/mira-fast/scripts/validate-run.mjs "<deck_dir>" --slide N
+node <pasta-de-skills-instalada>/mira-fast/scripts/validate-run.mjs "<deck_dir>" --slide N
 ```
+
+`<pasta-de-skills-instalada>` é `.claude/skills`, `.agents/skills` ou `.opencode/skills` (o mesmo diretório que contém a skill `mira-fast`).
 
 Após validar, grave `result-NN.json` com `n`, `ok`, `validation` e `attempts`. Só retorne `ok: true` após exit code 0.
