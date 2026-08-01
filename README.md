@@ -33,7 +33,7 @@ cd my-slides-folder
 npx mira-animator install
 ```
 
-The installer copies the agents to `.claude/skills/`, the templates to `mira-templates/`, creates the `decks/` folder, and writes `mira.config.json` + `CLAUDE.md`.
+The installer copies the agents to `.claude/skills/` (Claude Code), `.agents/skills/` (Codex, Cursor) or `.opencode/skills/` (OpenCode), the templates to `mira-templates/`, creates the `decks/` folder, and writes `mira.config.json` + `CLAUDE.md` / `AGENTS.md` depending on the engine.
 
 **Requirements:** Node.js 18.20.2+
 
@@ -62,7 +62,7 @@ The agents read from the sources, but write only to `decks/`.
 
 ## Creating a deck
 
-In Claude, just talk to `/mira-new` in plain language. It asks for the theme name and immediately creates the `decks/<theme>/` structure, with `references/` ready, so you can drop your source material in straight away, then it stops and asks whether you would rather describe the presentation in chat or put the files in that folder. From there it drives the rest conversationally (deck template, base theme, primary color), assembles the deck and, at the end, offers to trigger the pipeline.
+In Claude, just talk to `/mira-new` in plain language (in OpenCode and Codex, without the slash: `mira-new`). It asks for the theme name and immediately creates the `decks/<theme>/` structure, with `references/` ready, so you can drop your source material in straight away, then it stops and asks whether you would rather describe the presentation in chat or put the files in that folder. From there it drives the rest conversationally (deck template, base theme, primary color), assembles the deck and, at the end, offers to trigger the pipeline.
 
 ```text
 /mira-new create a new presentation called 'my-class'
@@ -132,7 +132,9 @@ Each orchestrator pauses between agents and keeps you in control of every step.
 /mira-fast /mira-vertical <topic or path>     # vertical 9:16
 ```
 
-It asks nothing, from topic to final HTML, so you trade the approval pauses above for speed. Before planning it creates the `decks/<theme>/` structure with `references/` and shows you the full path, so material you drop there is part of the plan. It never infers the format from the topic, and a source you point at that does not exist on disk fails immediately instead of producing an invented deck. Requires Claude Code 2.1.154 or newer with **Dynamic workflows** enabled in `/config`.
+(No OpenCode/Codex, sem a barra: `mira-fast spec driven development` etc.)
+
+It asks nothing, from topic to final HTML, so you trade the approval pauses above for speed. Before planning it creates the `decks/<theme>/` structure with `references/` and shows you the full path, so material you drop there is part of the plan. It never infers the format from the topic, and a source you point at that does not exist on disk fails immediately instead of producing an invented deck. Requires Claude Code 2.1.154 or newer with **Dynamic workflows** enabled in `/config`; on OpenCode it uses the built-in subagent (`task`) tool instead.
 
 ---
 
@@ -191,7 +193,7 @@ npx mira-animator uninstall          # remove Mira from the current folder
 | `uninstall` | Removes Mira from the current folder |
 | `memoria <sub>` | Preference memory. `lembrancas` prints what applies to a slide, `nota` records an explicit order, `consolidar` turns repeated corrections into candidate notes, `estado` activates/suspends/revokes one |
 
-> Creating a deck is **not** a CLI command — you do it conversationally in Claude with `/mira-new` (see [Creating a deck](#creating-a-deck)).
+> Creating a deck is **not** a CLI command — you do it conversationally with your agent via the `mira-new` skill (see [Creating a deck](#creating-a-deck)).
 
 ---
 
